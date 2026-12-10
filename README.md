@@ -86,10 +86,11 @@ changes to "Live". Then force a storage read error and confirm the widget still
 works.
 
 **5. AI code review.**
-[Screenshot(s) here: `![AI review of header.njk](images/ai-review-1.png)`]
-- *What the AI recommended:* [summarize it in your own words.] The code that
-  supports or contradicts it: [point to specific lines, e.g. in
-  `src/_includes/header.njk` or `src/guide.njk`].
-- *Decision:* [adopt / revise / reject, and why.] Before changing anything I would
-  [a concrete check: rebuild, compare `_site/` output for several pages, tab through
-  the nav, confirm `aria-current` still moves between pages].
+<img width="485" height="307" alt="scrsht1" src="https://github.com/user-attachments/assets/4ccfd7dc-0f27-452a-b685-9042d01b20f9" />
+<img width="536" height="344" alt="scrsht2" src="https://github.com/user-attachments/assets/a09c4a68-dc30-461c-bb0b-3a8475402032" />
+
+I would revise the suggestion rather than adopt it automatically. Moving "Time Blocks" into shared site data makes sense if I use the name in several places, because I could rename the site with one edit and avoid inconsistencies. If it only appears in my header, I would keep it hardcoded, since it's easier to read and another developer wouldn't have to look up the value.
+
+Before making the change, I would search my project for "Time Blocks" and save a copy of the current build output. After the change, I would rebuild and compare the two to make sure the HTML is the same. I would also check a few pages to confirm that the site name appears and that only the current page's link has aria-current="page".
+
+
