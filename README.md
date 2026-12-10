@@ -65,10 +65,37 @@ changes to "Live". Then force a storage read error and confirm the widget still
 works.
 
 **5. AI code review.**
-[Screenshot(s) here: `![AI review of header.njk](images/ai-review-1.png)`]
-- *What the AI recommended:* [summarize it in your own words.] The code that
-  supports or contradicts it: [point to specific lines, e.g. in
-  `src/_includes/header.njk` or `src/guide.njk`].
-- *Decision:* [adopt / revise / reject, and why.] Before changing anything I would
-  [a concrete check: rebuild, compare `_site/` output for several pages, tab through
-  the nav, confirm `aria-current` still moves between pages].
+"<header>
+<p><b>Time Blocks</b></p>
+<nav aria-label="Main">
+<ul>
+{%- for item in nav %}
+<li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{%- endfor %}
+</ul>
+</nav>
+</header>
+
+Review this code from my portfolio for maintainability. Suppose another developer needs to change or extend it next month. Identify one thing that already makes it easy to maintain and suggest one specific improvement. Explain the benefit, one tradeoff, and how I could verify that the behavior still works. Base your review on the code I shared, and tell me if you need more context."
+RESPONSE:
+"What already works well: the navigation is generated from nav instead of hand-written links. As long as a developer can find that data, they can add, rename or reorder pages without copying markup. The aria-current="page" check uses the same item.url as the link, so there's no separate "active page" setting to keep in sync.
+
+One improvement: move the hardcoded site name into shared site data.
+
+html
+<p><b>{{ site.title }}</b></p>
+
+Then define title as Time Blocks wherever your project keeps global data. For example, in an Eleventy project this could be _data/site.json:
+
+json
+{ "title": "Time Blocks" }
+
+Benefit: if the <title> tag, footer or social metadata also use the name, they can all read the same value, and renaming the project becomes a single edit. If the header is the only place it appears, the gain is small and I'd leave it as is.
+
+Tradeoff: the template becomes slightly less readable on its own, since a developer has to look up the value. Depending on your configuration, a missing or misspelled variable may also render as an empty string without any error."
+
+I would revise the suggestion rather than adopt it automatically. Moving "Time Blocks" into shared site data makes sense if I use the name in several places, because I could rename the site with one edit and avoid inconsistencies. If it only appears in my header, I would keep it hardcoded, since it's easier to read and another developer wouldn't have to look up the value.
+
+Before making the change, I would search my project for "Time Blocks" and save a copy of the current build output. After the change, I would rebuild and compare the two to make sure the HTML is the same. I would also check a few pages to confirm that the site name appears and that only the current page's link has aria-current="page".
+
+
