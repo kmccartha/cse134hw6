@@ -1,0 +1,16 @@
+---
+title: Study
+description: Study guides for computer science students who work part time, from project steps to exam prep.
+---
+<h1>Study</h1>
+<p>Short guides for fitting study into a week that already has classes and shifts. Pick one to read.</p>
+<section class="card-grid">
+<h2>Study guides</h2>
+{%- for guide in guides %}
+<article>
+<h3><a href="/study/{{ guide.slug }}.html">{{ guide.title }}</a></h3>
+<p>{{ guide.summary }}</p>
+<p>About {{ guide.minutes }} minutes</p>
+</article>
+{%- endfor %}
+</section>

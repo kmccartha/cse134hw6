@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "project-steps",
+    "title": "Break a project into steps",
+    "summary": "Turn a big assignment into blocks you can finish in one sitting.",
+    "minutes": 20,
+    "intro": "A project that says 'build the app' never feels startable. Splitting it into small, checkable steps lets you slot work into the gaps between classes and shifts.",
+    "steps": [
+      "Write the final deliverable and the due date at the top of a page.",
+      "List every part the assignment asks for, such as setup, core feature, testing and write-up.",
+      "Estimate each part in 60 to 90 minute blocks.",
+      "Place the blocks on your plan, working backward from the due date.",
+      "Leave one empty block before the deadline for things that go wrong."
+    ],
+    "tip": "Name each block by its outcome, like 'finish the login form', not by the project."
+  },
+  {
+    "slug": "exam-prep",
+    "title": "Plan exam prep backward from the date",
+    "summary": "Spread review over the weeks before an exam instead of one long night.",
+    "minutes": 15,
+    "intro": "Short, repeated review beats one long cram, and it fits a part-time work schedule much better. Start from the exam date and count backward.",
+    "steps": [
+      "Put the exam date on your plan and mark the three days before it as review only.",
+      "List the topics the exam covers and rate each one: solid, shaky or unknown.",
+      "Schedule the unknown topics first, one per block, in the earliest open slots.",
+      "Add one practice-problem block per topic in the final week.",
+      "Protect sleep the night before. Move any shift you can."
+    ],
+    "tip": "Put study blocks right after the related lecture while the material is fresh."
+  },
+  {
+    "slug": "focus-sessions",
+    "title": "Run a focus session between shifts",
+    "summary": "Use a short, protected block with one goal and a clear stop, then take a break with something quick to read.",
+    "breakWidget": true,
+    "minutes": 10,
+    "intro": "You rarely get a free afternoon. A focus session is a small block you can run in a gap, with a goal set before you start and a hard stop at the end.",
+    "steps": [
+      "Pick one goal that fits the time you have, such as 'solve problems 1 to 3'.",
+      "Set a timer for 45 minutes and put your phone out of reach.",
+      "Work only on that goal. Write down any other idea and keep going.",
+      "When the timer ends, stop and note what you finished.",
+      "Take a 10 minute break before the next block or shift."
+    ],
+    "tip": "Leave a 30 minute buffer after a shift before starting a session."
+  }
+  ,
+    {
+    "slug": "weekly-review",
+    "title": "Do a ten-minute weekly review",
+    "summary": "Compare your plan with what happened and adjust the next week.",
+    "minutes": 10,
+    "intro": "A short review each week shows where your estimates were off.",
+    "steps": ["Open last week's plan.", "Mark what finished and what slipped.", "Move slipped items into next week's open blocks."],
+    "tip": "Do the review at the same time each week."
+    }
+]

@@ -1,0 +1,10 @@
+<header>
+<p><b>Time Blocks</b></p>
+<nav aria-label="Main">
+<ul>
+{%- for item in nav %}
+<li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{%- endfor %}
+</ul>
+</nav>
+</header>

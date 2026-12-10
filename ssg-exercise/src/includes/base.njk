@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ description }}">
+<title>{{ title }} | Time Blocks</title>
+<link rel="stylesheet" href="/styles.css">
+{%- if not noScripts %}
+<script src="/theme.js"></script>
+{%- endif %}
+{%- for src in extraScripts %}
+<script src="{{ src }}" defer></script>
+{%- endfor %}
+{%- if guide and guide.breakWidget %}
+<script src="/break-fact.js" defer></script>
+{%- endif %}
+</head>
+<body>
+{% include "header.njk" %}
+<main>
+{{ content | safe }}
+</main>
+{% include "footer.njk" %}
+</body>
+</html>

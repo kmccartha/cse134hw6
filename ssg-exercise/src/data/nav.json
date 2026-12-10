@@ -1,0 +1,11 @@
+[
+  { "label": "Home", "url": "/index.html" },
+  { "label": "Plan", "url": "/plan.html" },
+  { "label": "Study", "url": "/study.html" },
+  { "label": "Balance", "url": "/balance.html" },
+  { "label": "Track", "url": "/track.html" },
+  { "label": "About", "url": "/about.html" },
+  { "label": "Experiments", "url": "/experiments.html" },
+  { "label": "Contact Form", "url": "/form-no-js.html" },
+  { "label": "Enhanced Form", "url": "/form-with-js.html" }
+]

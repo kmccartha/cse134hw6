@@ -1,0 +1,37 @@
+---
+pagination:
+  data: guides
+  size: 1
+  alias: guide
+permalink: "study/{{ guide.slug }}.html"
+eleventyComputed:
+  title: "{{ guide.title }}"
+  description: "{{ guide.summary }}"
+---
+<p><a href="/study.html">&larr; Back to all study guides</a></p>
+<h1>{{ guide.title }}</h1>
+<p>About {{ guide.minutes }} minutes</p>
+<p>{{ guide.intro }}</p>
+<section>
+<h2>Steps</h2>
+<ol>
+{%- for step in guide.steps %}
+<li>{{ step }}</li>
+{%- endfor %}
+</ol>
+</section>
+<section>
+<h2>Tip</h2>
+<p>{{ guide.tip }}</p>
+</section>
+{%- if guide.breakWidget %}
+<section>
+<h2>Take your break</h2>
+<p>Step 5 is a 10 minute break. If you want something short to read while you rest your eyes, load a fact below. Use "Larger text" if you are reading from a distance.</p>
+<button type="button" id="large-text-toggle" aria-controls="break-reader" aria-pressed="false" hidden>Larger text</button>
+<break-fact id="break-reader">
+<p>Enable JavaScript to load live facts for your break. Until then: stand up, drink some water and look at something far away.</p>
+</break-fact>
+</section>
+{%- endif %}
+<p><a href="/study.html">&larr; Back to all study guides</a></p>
