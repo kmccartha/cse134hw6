@@ -7,5 +7,6 @@
   { "label": "About", "url": "/about.html" },
   { "label": "Experiments", "url": "/experiments.html" },
   { "label": "Contact Form", "url": "/form-no-js.html" },
-  { "label": "Enhanced Form", "url": "/form-with-js.html" }
+  { "label": "Enhanced Form", "url": "/form-with-js.html" },
+  { "label": "Find a Guide", "url": "/explore.html" }
 ]

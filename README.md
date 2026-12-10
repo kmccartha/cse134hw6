@@ -1,3 +1,24 @@
+## Build and preview
+
+- **Node version tested:** [FILL IN: run `node -v`, for example v20.x.x]
+- **Install dependencies:** `cd ssg-exercise && npm install`
+- **Build:** `npm run build`
+- **Preview locally:** `npm start`, then open the address Eleventy prints (usually http://localhost:8080/)
+- **Generated output folder:** `ssg-exercise/_site/`
+
+## Rebuild checks (Parts 1 and 2)
+
+**Part 1: shared layout.** The layout is `ssg-exercise/src/_includes/base.njk`, which includes `header.njk` and `footer.njk`. The navigation links come from `ssg-exercise/src/_data/nav.json`. To reproduce the check, edit the footer text or a nav label, rebuild, and open these deployed pages. Each one shows the change:
+
+- https://dazzling-hamster-e358ed.netlify.app/
+- https://dazzling-hamster-e358ed.netlify.app/plan.html
+- https://dazzling-hamster-e358ed.netlify.app/study.html
+
+**Part 2: collection.** The single content source is `ssg-exercise/src/_data/guides.json`. The index template is `ssg-exercise/src/study.njk`, and the shared detail template is `ssg-exercise/src/guide.njk`, which generates one page per entry. To reproduce the check, add an entry to `guides.json` and rebuild. The index lists it and a new detail page is created:
+
+- Index: https://dazzling-hamster-e358ed.netlify.app/study.html
+- Existing detail page: https://dazzling-hamster-e358ed.netlify.app/study/focus-sessions.html
+
 ## Portfolio Walkthrough
 
 **1. Visitor task and design decisions.**

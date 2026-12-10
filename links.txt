@@ -1,2 +1,4 @@
-Repository: https://github.com/kmccartha/cse134hw5
-Website: https://inspiring-lokum-bf6a2e.netlify.app/
+https://github.com/kmccartha/cse134hw6
+https://dazzling-hamster-e358ed.netlify.app/
+https://dazzling-hamster-e358ed.netlify.app/study.html
+https://dazzling-hamster-e358ed.netlify.app/study/focus-sessions.html

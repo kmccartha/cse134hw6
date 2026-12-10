@@ -1,0 +1,28 @@
+---
+title: Find a Guide
+description: Enter how many minutes you have and see which study guides fit.
+extraScripts:
+  - /explore.js
+---
+<h1>Find a guide for the time you have</h1>
+
+<noscript>
+<p>This finder needs JavaScript. You can still <a href="/study.html">browse all study guides</a>.</p>
+</noscript>
+
+<section id="list-view">
+<form id="explore-form">
+<div class="form-field">
+<label for="minutes">Minutes available</label>
+<p id="minutes-hint" class="hint">Enter a whole number from 5 to 120.</p>
+<input type="number" id="minutes" name="minutes" min="5" max="120" step="1" required aria-describedby="minutes-hint">
+</div>
+<button type="submit">Find guides</button>
+</form>
+<p id="explore-status" role="status"></p>
+<div id="explore-results"></div>
+</section>
+
+<section id="detail-view" hidden>
+<div id="explore-detail"></div>
+</section>
